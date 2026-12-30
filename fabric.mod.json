@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "claudegeist",
+  "version": "1.0.0",
+  "name": "Claude Geist",
+  "environment": "client",
+  "entrypoints": { "client": ["geist.ClaudeGeist"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}
